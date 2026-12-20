@@ -1,14 +1,13 @@
 # FNB-SALES-ANALYSIS
 
-This project analyses FNB Sales data to determine the following information;
-Daily sales price per unit
-Average unit sales price of this product
-Daily % gross profit
-Daily % gross profit per unit
 
-Determine 3 periods where the product was on promotion/special and answer the below questions
-a. What was the Price Elasticity of Demand during each of these periods? 
-b. In your opinion, does this product perform better or worse when sold at a 
-promotional price? 
+This project analyses daily sales data for a retail product to evaluate sales performance, profitability, pricing behaviour and customer demand. Using data analysis and visualisation, the project aims to develop key performance metrics, assess the impact of promotional pricing through Price Elasticity of Demand, and identify trends and opportunities to improve commercial performance.
+
+The analysis covers daily sales, cost of sales, daily gross profit,gross profit, daily sales price per unit, average unit sales price , sales volumes and promotional performance. It also explores trading patterns across weekdays and the relationship between selling price and demand.
+
+The ultimate objective is to translate sales data into actionable business insights that support informed pricing decisions, improved profitability and more effective promotional strategies.
 
 Insights are presented on interactive dashboards and an executive presentation to support data-driven decisionsto drive sales growth
+
+
+INSIGHTS AND RECOMMENDATIONS ARE ON PROJECT PRESENTATION-POWEPOINT
